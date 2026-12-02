@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:312e81,100:06b6d4&height=240&section=header&text=Nishant%20Unavane&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20AGENTS%20%E2%80%A2%20LOCAL-FIRST%20TOOLS%20%E2%80%A2%20MCP&descSize=16&descAlignY=59" width="100%" alt="Nishant Unavane — AI agents, local-first tools and MCP" />
+<picture>
+  <img alt="Animated Pac-Man contribution graph" src="https://raw.githubusercontent.com/IamNishant51/IamNishant51/output/pacman.svg" width="100%">
+</picture>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=67E8F9&center=true&vCenter=true&width=720&height=36&lines=Building+autonomous+AI+agents;Keeping+developer+tools+local-first;Connecting+models%2C+tools+%26+the+real+world" alt="Animated headline: autonomous AI agents, local-first tools, and connected systems" /></a>
 
@@ -109,15 +111,7 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IamNishant51/IamNishant51/output/pacman.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IamNishant51/IamNishant51/output/pacman.svg">
   <img alt="Animated Pac-Man contribution graph" src="https://raw.githubusercontent.com/IamNishant51/IamNishant51/output/pacman.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IamNishant51/IamNishant51/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IamNishant51/IamNishant51/output/github-contribution-grid-snake-light.svg">
-  <img alt="Animated contribution grid snake" src="https://raw.githubusercontent.com/IamNishant51/IamNishant51/output/github-contribution-grid-snake-dark.svg" width="100%">
 </picture>
 
 </div>
@@ -133,7 +127,5 @@
 [Portfolio](https://nishantunavane.qzz.io) · [GitHub](https://github.com/IamNishant51) · [LinkedIn](https://www.linkedin.com/in/nishant-unavane-008291275) · [Email](mailto:nishantunawne0007@gmail.com)
 
 <sub>For AI agents: start with <a href="https://github.com/IamNishant51/IamNishant51/blob/main/AGENTS.md">AGENTS.md</a> and <a href="https://github.com/IamNishant51/IamNishant51/blob/main/llms.txt">llms.txt</a>. <a href="https://nishantunavane.qzz.io">Canonical source</a>.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,55:312e81,100:0d1117&height=100&section=footer" width="100%" alt="" />
 
 </div>
