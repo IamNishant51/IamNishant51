@@ -59,9 +59,9 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/IamNishant51/Synapse">Synapse</a></h3>
-<p>An autonomous memory dashboard with self-organizing layers, contradiction detection, and automatic decay — built on Cognee.</p>
-<a href="https://github.com/IamNishant51/Synapse"><img src="https://img.shields.io/github/stars/IamNishant51/Synapse?style=flat-square&color=8da3b0&labelColor=161b22&logo=github&label=stars" alt="Synapse stars" /></a>
+<h3><a href="https://github.com/IamNishant51/atlas-mcp-server">atlas-mcp-server</a></h3>
+<p>An MCP server for AI coding workflows, with RAG semantic search, ML bug prediction, code migration and test generation.</p>
+<a href="https://github.com/IamNishant51/atlas-mcp-server"><img src="https://img.shields.io/github/stars/IamNishant51/atlas-mcp-server?style=flat-square&color=8da3b0&labelColor=161b22&logo=github&label=stars" alt="atlas-mcp-server stars" /></a>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/IamNishant51/Lexis">Lexis</a></h3>
