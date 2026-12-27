@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/banner-eye.jpg" alt="Look closer — beyond the obvious" width="100%">
-</p>
-
 <h1 align="center">Nishant Unavane</h1>
 
 <h3 align="center">AI Agents · MCP Servers · VS Code Extensions</h3>
