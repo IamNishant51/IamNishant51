@@ -1,34 +1,40 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/banner-ascii.webp" alt="Nishant builds agents — ASCII art" width="100%">
+</p>
 
-<picture>
-  <img alt="Animated Pac-Man contribution graph" src="https://raw.githubusercontent.com/IamNishant51/IamNishant51/output/pacman.svg" width="100%">
-</picture>
+<h1 align="center">Nishant Unavane</h1>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=18&pause=1300&color=9CB7C5&center=true&vCenter=true&width=720&height=36&lines=Building+autonomous+AI+agents;Keeping+developer+tools+local-first;Connecting+models%2C+tools+%26+the+real+world" alt="Animated headline: autonomous AI agents, local-first tools, and connected systems" /></a>
+<h3 align="center">AI Agents · MCP Servers · VS Code Extensions</h3>
 
-<br />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=50&lines=%3E+Building+autonomous+AI+agents;%3E+Keeping+developer+tools+local-first;%3E+Connecting+models%2C+tools+%26+the+real+world" alt="Typing SVG" />
+</p>
 
+<p align="center">
+Autonomous AI, built for builders. I create AI agents, local-first developer tools, and MCP servers — mostly with TypeScript and Python.
+</p>
+
+<p align="center">
 <a href="https://nishantunavane.qzz.io"><img src="https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=vercel&logoColor=9cb7c5" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/nishant-unavane-008291275"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=9cb7c5" alt="LinkedIn" /></a>
 <a href="mailto:nishantunawne0007@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=9cb7c5" alt="Email Nishant" /></a>
+<a href="https://marketplace.visualstudio.com/publishers/NishantUnavane"><img src="https://img.shields.io/badge/VS%20Code%20Marketplace-161b22?style=flat-square&logo=visualstudiocode&logoColor=9cb7c5" alt="VS Code Marketplace" /></a>
 <img src="https://img.shields.io/badge/Open%20to%20work-161b22?style=flat-square&logo=github&logoColor=9cb7c5" alt="Open to work" />
-
-<br /><br />
-
-**Autonomous AI, built for builders.** I create AI agents, local-first developer tools, and MCP servers — mostly with TypeScript and Python.
-
-[![Contributions](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FIamNishant51%2FIamNishant51%2Foutput%2Fstats-contributions.json&style=flat-square&color=8da3b0&labelColor=161b22)](https://github.com/IamNishant51)
-[![Followers](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FIamNishant51%2FIamNishant51%2Foutput%2Fstats-followers.json&style=flat-square&color=8da3b0&labelColor=161b22)](https://github.com/IamNishant51?tab=followers)
-[![Public repositories](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FIamNishant51%2FIamNishant51%2Foutput%2Fstats-repos.json&style=flat-square&color=8da3b0&labelColor=161b22)](https://github.com/IamNishant51?tab=repositories)
-[![Pull requests](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FIamNishant51%2FIamNishant51%2Foutput%2Fstats-prs.json&style=flat-square&color=8da3b0&labelColor=161b22)](https://github.com/IamNishant51?tab=pulls)
-
-</div>
+</p>
 
 ---
 
-<h2 align="center">Focus</h2>
+<h2 align="center">About</h2>
 
-<div align="center">
+<p align="center">
+  <img src="./assets/specimen.webp" alt="Specimen — Nishant Unavane, solo builder" width="100%">
+</p>
+
+**Nishant Unavane** — a fullstack developer from Pune, India, building AI agents, VS Code extensions, and MCP servers.
+
+I build tools that keep AI local-first and private: autonomous coding agents with memory and multi-agent orchestration, editor experiences that run models on your own machine, and Model Context Protocol servers that connect models to the real world.
+
+Currently focused on **autonomous agents, MCP infrastructure, and local AI** — shipping in public, one release at a time.
 
 | Area | What I build |
 |:---|:---|
@@ -36,7 +42,19 @@
 | **Developer tools** | VS Code experiences that bring AI to the editor without sending code to the cloud. |
 | **MCP + local AI** | Model Context Protocol servers and local models with privacy at the core. |
 
-</div>
+---
+
+<h2 align="center">Connect</h2>
+
+<p align="center">
+  <a href="https://github.com/IamNishant51"><img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/nishant-unavane-008291275"><img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:nishantunawne0007@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Email" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://marketplace.visualstudio.com/publishers/NishantUnavane"><img src="https://skillicons.dev/icons?i=vscode" height="45" alt="VS Code Marketplace" /></a>
+</p>
 
 ---
 
@@ -87,15 +105,15 @@
 
 ---
 
-<h2 align="center">Tools &amp; technologies</h2>
+<h2 align="center">Tech Stack</h2>
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,py,js,react,nextjs,nodejs,fastapi,threejs,git,github,vscode,docker&theme=dark" alt="Tech stack" />
+</p>
 
-[![Tech stack](https://skillicons.dev/icons?i=ts,py,js,react,nextjs,nodejs,fastapi,threejs&theme=dark)](https://skillicons.dev)
-
+<p align="center">
 **TypeScript** · **Python** · JavaScript · React / Next.js · Node.js · FastAPI · Three.js · Ollama
-
-</div>
+</p>
 
 ### Open source on npm
 
@@ -106,7 +124,32 @@
 
 ---
 
-<h2 align="center">Contribution activity</h2>
+<h2 align="center">GitHub Stats</h2>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=IamNishant51&theme=city_lights&hide_border=false&border_radius=5" height="150" alt="GitHub streak stats" />
+
+<br /><br />
+
+[![Contributions](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FIamNishant51%2FIamNishant51%2Foutput%2Fstats-contributions.json&style=flat-square&color=8da3b0&labelColor=161b22)](https://github.com/IamNishant51)
+[![Followers](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FIamNishant51%2FIamNishant51%2Foutput%2Fstats-followers.json&style=flat-square&color=8da3b0&labelColor=161b22)](https://github.com/IamNishant51?tab=followers)
+[![Public repositories](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FIamNishant51%2FIamNishant51%2Foutput%2Fstats-repos.json&style=flat-square&color=8da3b0&labelColor=161b22)](https://github.com/IamNishant51?tab=repositories)
+[![Pull requests](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FIamNishant51%2FIamNishant51%2Foutput%2Fstats-prs.json&style=flat-square&color=8da3b0&labelColor=161b22)](https://github.com/IamNishant51?tab=pulls)
+
+</div>
+
+---
+
+<h2 align="center">Activity Graph</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IamNishant51&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=58A6FF&area=true&hide_border=true&radius=16" alt="Activity Graph" />
+</p>
+
+---
+
+<h2 align="center">Contribution Activity</h2>
 
 <div align="center">
 
