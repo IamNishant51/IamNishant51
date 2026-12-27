@@ -1,4 +1,6 @@
-<h1 align="center">Nishant Unavane</h1>
+<p align="center">
+  <img src="./assets/name-pixel.png" alt="Nishant Unavane" width="100%">
+</p>
 
 <h3 align="center">AI Agents · MCP Servers · VS Code Extensions</h3>
 
