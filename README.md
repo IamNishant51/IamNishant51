@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-ascii.webp" alt="Nishant builds agents — ASCII art" width="100%">
+  <img src="./assets/specimen.webp" alt="Specimen — Nishant Unavane, solo builder" width="100%">
 </p>
 
 <h1 align="center">Nishant Unavane</h1>
@@ -25,10 +25,6 @@ Autonomous AI, built for builders. I create AI agents, local-first developer too
 ---
 
 <h2 align="center">About</h2>
-
-<p align="center">
-  <img src="./assets/specimen.webp" alt="Specimen — Nishant Unavane, solo builder" width="100%">
-</p>
 
 **Nishant Unavane** — a fullstack developer from Pune, India, building AI agents, VS Code extensions, and MCP servers.
 
