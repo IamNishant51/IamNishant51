@@ -140,18 +140,6 @@ Autonomous AI, built for builders. I create AI agents, local-first developer too
 
 ---
 
-<h2 align="center">Contribution Activity</h2>
-
-<div align="center">
-
-<picture>
-  <img alt="Animated Pac-Man contribution graph" src="https://raw.githubusercontent.com/IamNishant51/IamNishant51/output/pacman.svg" width="100%">
-</picture>
-
-</div>
-
----
-
 <div align="center">
 
 <h2>Get in touch</h2>
