@@ -112,7 +112,7 @@ Currently focused on **autonomous agents, MCP infrastructure, and local AI** —
 </p>
 
 <p align="center">
-**TypeScript** · **Python** · JavaScript · React / Next.js · Node.js · FastAPI · Three.js · Ollama
+<strong>TypeScript</strong> · <strong>Python</strong> · JavaScript · React / Next.js · Node.js · FastAPI · Three.js · Ollama
 </p>
 
 ### Open source on npm
