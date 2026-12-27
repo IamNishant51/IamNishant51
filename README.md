@@ -124,7 +124,7 @@
 
 **Based in India · Open to work**
 
-[Portfolio](https://nishantunavane.qzz.io) · [GitHub](https://github.com/IamNishant51) · [LinkedIn](https://www.linkedin.com/in/nishant-unavane-008291275) · [Email](mailto:nishantunawne0007@gmail.com)
+[Portfolio](https://nishantunavane.qzz.io) · [GitHub](https://github.com/IamNishant51) · [LinkedIn](https://www.linkedin.com/in/nishant-unavane-008291275) · [Email](mailto:nishantunawne0007@gmail.com) · [VS Code Marketplace](https://marketplace.visualstudio.com/publishers/NishantUnavane)
 
 <sub>For AI agents: start with <a href="https://github.com/IamNishant51/IamNishant51/blob/main/AGENTS.md">AGENTS.md</a> and <a href="https://github.com/IamNishant51/IamNishant51/blob/main/llms.txt">llms.txt</a>. <a href="https://nishantunavane.qzz.io">Canonical source</a>.</sub>
 
