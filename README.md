@@ -26,15 +26,18 @@ Autonomous AI, built for builders. I create AI agents, local-first developer too
 
 <h2 align="center">About</h2>
 
-<p align="center">
-  <img src="./assets/eye-scan.webp" alt="Eye scan" width="360">
-</p>
-
-**Nishant Unavane** — a fullstack developer from Pune, India, building AI agents, VS Code extensions, and MCP servers.
-
-I build tools that keep AI local-first and private: autonomous coding agents with memory and multi-agent orchestration, editor experiences that run models on your own machine, and Model Context Protocol servers that connect models to the real world.
-
-Currently focused on **autonomous agents, MCP infrastructure, and local AI** — shipping in public, one release at a time.
+<table>
+<tr>
+<td width="38%" valign="top">
+<img src="./assets/eye-scan.webp" alt="Eye scan" width="100%">
+</td>
+<td width="62%" valign="top">
+<p><strong>Nishant Unavane</strong> — a fullstack developer from Pune, India, building AI agents, VS Code extensions, and MCP servers.</p>
+<p>I build tools that keep AI local-first and private: autonomous coding agents with memory and multi-agent orchestration, editor experiences that run models on your own machine, and Model Context Protocol servers that connect models to the real world.</p>
+<p>Currently focused on <strong>autonomous agents, MCP infrastructure, and local AI</strong> — shipping in public, one release at a time.</p>
+</td>
+</tr>
+</table>
 
 | Area | What I build |
 |:---|:---|
