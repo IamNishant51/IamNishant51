@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/wake-up-neo.webp" alt="Wake up, Neo..." width="420">
+  <img src="./assets/banner-eye.jpg" alt="Look closer — beyond the obvious" width="100%">
 </p>
 
 <h1 align="center">Nishant Unavane</h1>
@@ -25,6 +25,10 @@ Autonomous AI, built for builders. I create AI agents, local-first developer too
 ---
 
 <h2 align="center">About</h2>
+
+<p align="center">
+  <img src="./assets/eye-scan.webp" alt="Eye scan" width="360">
+</p>
 
 **Nishant Unavane** — a fullstack developer from Pune, India, building AI agents, VS Code extensions, and MCP servers.
 
