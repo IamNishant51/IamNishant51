@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/wake-up-neo.gif" alt="Wake up, Neo..." width="420">
+  <img src="./assets/wake-up-neo.webp" alt="Wake up, Neo..." width="420">
 </p>
 
 <h1 align="center">Nishant Unavane</h1>
