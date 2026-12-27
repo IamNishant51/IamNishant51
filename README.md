@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/specimen.webp" alt="Specimen — Nishant Unavane, solo builder" width="100%">
+  <img src="./assets/wake-up-neo.jpg" alt="Wake up, Neo..." width="420">
 </p>
 
 <h1 align="center">Nishant Unavane</h1>
