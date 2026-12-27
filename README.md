@@ -137,14 +137,6 @@ Currently focused on **autonomous agents, MCP infrastructure, and local AI** —
 
 ---
 
-<h2 align="center">Activity Graph</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IamNishant51&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=58A6FF&area=true&hide_border=true&radius=16" alt="Activity Graph" />
-</p>
-
----
-
 <h2 align="center">Contribution Activity</h2>
 
 <div align="center">
