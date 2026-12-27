@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/name-pixel.png" alt="Nishant Unavane" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/name-pixel-white.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/name-pixel-black.png">
+    <img src="./assets/name-pixel-black.png" alt="Nishant Unavane" width="100%">
+  </picture>
 </p>
 
 <h3 align="center">AI Agents · MCP Servers · VS Code Extensions</h3>
